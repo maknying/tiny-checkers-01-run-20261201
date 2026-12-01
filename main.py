@@ -1,6 +1,6 @@
 import json,os,urllib.request as u
 U=os.environ["MAKEFUN_ENV_URL"]
-V=130
+V=150
 A=[ord(x)-48 for x in '/08040800000000/105050200407070360:0:0700;0>0>0:?0@0@0@00000000/']
 K=[ord(x)-48 for x in '*00030-00006030-00609030060<09033090<06003090600-03060000-03000*']
 G=(1<<64)-1
@@ -105,7 +105,7 @@ def C(B,sd,q):
  mv=g(B,sd)
  if len(mv)==1:return mv[0]
  T.clear();n=0
- L=2600+520*c
+ L=2600+650*c
  best=mv[0]
  for dep in range(1,40):
   try:
